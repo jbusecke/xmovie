@@ -31,4 +31,5 @@ repos:
     rev: "6.0.0"
     hooks:
       - id: flake8
-autoupdate_schedule: quarterly
+ci:
+  autoupdate_schedule: quarterly

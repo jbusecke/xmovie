@@ -31,5 +31,11 @@ repos:
     rev: "6.0.0"
     hooks:
       - id: flake8
+
+  - repo: https://github.com/zizmorcore/zizmor-pre-commit
+    rev: "v1.33.1"
+    hooks:
+      - id: zizmor
+
 ci:
   autoupdate_schedule: quarterly

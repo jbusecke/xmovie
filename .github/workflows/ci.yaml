@@ -31,6 +31,8 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - name: Create conda environment
         uses: mamba-org/provision-with-micromamba@main
         with:
@@ -68,6 +70,8 @@ jobs:
       fail-fast: false
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - name: Create conda environment
         uses: mamba-org/provision-with-micromamba@main
         with:

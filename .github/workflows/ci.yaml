@@ -9,6 +9,8 @@ on:
   schedule:
     - cron: "0 13 * * 1"
 
+permissions: {}
+
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
@@ -19,6 +21,8 @@ jobs:
     if: github.repository == 'jbusecke/xmovie'
     runs-on: ${{ matrix.os }}
     timeout-minutes: 30
+    permissions:
+      contents: read
     defaults:
       run:
         shell: bash -l {0}
@@ -63,6 +67,8 @@ jobs:
     if: github.repository == 'jbusecke/xmovie'
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    permissions:
+      contents: read
     defaults:
       run:
         shell: bash -l {0}

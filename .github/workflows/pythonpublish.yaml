@@ -7,9 +7,13 @@ on:
     tags:
       - 'v*'
 
+permissions: {}
+
 jobs:
   build-artifacts:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     if: github.repository == 'jbusecke/xmovie'
     steps:
       - uses: actions/checkout@v4

@@ -1,6 +1,6 @@
 [tool.ruff]
 line-length = 105
-target-version = "py38"
+target-version = "py311"
 extend-exclude = ["xmovie/_version.py", "*.ipynb", "*.md"]
 
 [tool.ruff.lint]

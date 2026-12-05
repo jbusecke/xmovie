@@ -242,7 +242,7 @@ def rotating_globe(
     coastline=True,
     style=None,
     debug=False,
-    **kwargs
+    **kwargs,
 ):
     """
     Rotating globe plot.
